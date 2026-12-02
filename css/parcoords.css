@@ -164,10 +164,13 @@ body {
 
 
 .parcoords text {
-	font-size: 2rem;
-	font-family:'Roboto';
+	font-size: 12px;
+	font-family: 'Roboto', sans-serif;
+}
+.parcoords text.label {
+	font-weight: bold;
 }
 .parcoords .tick  text {
-	font-size: 2.5rem;
+	font-size: 18px;
 }
 
