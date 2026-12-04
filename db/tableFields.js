@@ -196,7 +196,7 @@ let tableFields = {
 	},
 
 	"META.PSYCHOLOGICAL_GROUNDING": {
-		title: "PSYCH. GROUNDING",
+		title: "PSYCH. CITED",
 		description: "Psychological concepts the paper draws on (mentioned, framing or motivating the approach)",
 		searchable:true,
 		filter:true,
@@ -207,7 +207,7 @@ let tableFields = {
 	},
 
 	"META.PSYCHOLOGICAL_GROUNDING_INFORMED": {
-		title: "PSYCH. INFORMED",
+		title: "PSYCH. DESIGN",
 		description: "Psychological concepts informing a concrete design parameter, mapping, threshold or rule.",
 		searchable:true,
 		filter:true,
