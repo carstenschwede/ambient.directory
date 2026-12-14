@@ -52,6 +52,7 @@ let tableFields = {
 	"BIBTEX.title": {
 		searchable:true,
 		filter:"*",
+		filterAlso: ["META.Name"],
 		render: {
 			width: 300,
 			transform: function(data) {
